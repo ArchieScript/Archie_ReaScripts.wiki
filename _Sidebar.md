@@ -1,3 +1,0 @@
-[GetAelect]()
-
-[SetAdgdff]()
